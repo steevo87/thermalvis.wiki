@@ -37,7 +37,8 @@ At present, there are no binary installers provided. The recommended method for 
  * qt (optional)
  * pcl (optional)
  * libav (optional)
-   * sudo apt-get install libav-tools
+   * ```sudo apt-get install libav-tools```
+   * ```sudo apt-get install libavformat-dev```
 
 #### Method
 
