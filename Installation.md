@@ -36,6 +36,8 @@ At present, there are no binary installers provided. The recommended method for 
  * boost (optional)
  * qt (optional)
  * pcl (optional)
+ * libav (optional)
+   * sudo apt-get install libav-tools
 
 #### Method
 
