@@ -39,6 +39,8 @@ At present, there are no binary installers provided. The recommended method for 
  * libav (optional)
    * ```sudo apt-get install libav-tools```
    * ```sudo apt-get install libavformat-dev```
+ * FFMPEG (optional)
+   * http://ffmpeg.org/download.html#LinuxBuilds
 
 #### Method
 
