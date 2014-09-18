@@ -15,6 +15,8 @@ At present, there are no binary installers provided. The recommended method for 
  * boost (optional)
  * qt (optional)
  * pcl (optional)
+ * Eigen (optional)
+   * Add ```C:\eigen;``` to System Path. Need to restart CMake afterwards (and probably delete the cache) for change to have any effect.
 
 #### Method
 
