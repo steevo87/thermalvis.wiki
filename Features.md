@@ -1,4 +1,6 @@
 # mm-calibrator
+Multi-modal and multi-device camera calibration system.
+
 Built upon the OpenCV libraries, this camera calibration system is designed to be simpler and quicker to use than other alternatives - especially for the case of thermal-infrared cameras. It utilizes the latest code available in the OpenCV libraries for tasks such as pattern searching, distortion modelling and intrinsic and extrinsic calibration. It also includes an implementation of an optimal frame selection algorithm which eliminates the need for the user to manually select frames for calibration. Additionally, in order to facilitate simultaneous multi-modal calibration (such as of thermal-infrared and visible spectrum cameras), it includes an alternative pattern finding algorithm designed to accurately locate a calibration mask. The system can handle image sequences, or stored or streamed video as input.
 
 The mm-calibrator system has also been integrated into ROS (Robotics Operating System). 
@@ -15,3 +17,13 @@ The top row shows three images captured from a multi-device capture rig, compris
 ![Left View (Uncalibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-1-0.jpg) ![Thermal View (Uncalibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-2-0.jpg) ![Right View (Uncalibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-3-0.jpg) 
 
 ![Left View (Calibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-4-0.jpg) ![Thermal View (Calibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-5-0.jpg) ![Right View (Calibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-6-0.jpg)
+
+# dd-evaluator
+Multi-modal feature detector and descriptor evaluation system.
+
+Built upon the OpenCV libraries, this evaluation system is designed to be more automated and comprehensive than conventional systems for evaluating local feature detectors and descriptors. It includes components such as detector sensitivity analyses, within-level transformation analyses and the ability to evaluate in and between different modalities (such as thermal-infrared). It also offers the ability to average detector and descriptor performance over a sequence of images, rather than just a single pair of images. The project is designed to be compiled and utilized easily provided that OpenCV is installed.
+
+#### Demonstration of results
+The two figures below show some of the typical output able to be produced by this system.
+
+![Example feature detection](http://dl.dropbox.com/u/28723659/star_features_example.png) ![Example plot](http://dl.dropbox.com/u/28723659/demo_detector_plot.png)
