@@ -1,17 +1,17 @@
 # mm-calibrator
+Built upon the OpenCV libraries, this camera calibration system is designed to be simpler and quicker to use than other alternatives - especially for the case of thermal-infrared cameras. It utilizes the latest code available in the OpenCV libraries for tasks such as pattern searching, distortion modelling and intrinsic and extrinsic calibration. It also includes an implementation of an optimal frame selection algorithm which eliminates the need for the user to manually select frames for calibration. Additionally, in order to facilitate simultaneous multi-modal calibration (such as of thermal-infrared and visible spectrum cameras), it includes an alternative pattern finding algorithm designed to accurately locate a calibration mask. The system can handle image sequences, or stored or streamed video as input.
 
-Built upon the OpenCV libraries, this camera calibration system is designed to be simpler and quicker to use than other alternatives. It utilizes the latest code available in the OpenCV libraries for tasks such as pattern searching, distortion modelling and intrinsic and extrinsic calibration. It also includes an implementation of an optimal frame selection algorithm which eliminates the need for the user to manually select frames for calibration. Additionally, in order to facilitate simultaneous multi-modal calibration (such as of thermal-infrared and visible spectrum cameras), it includes an alternative pattern finding algorithm designed to accurately locate a calibration mask. The system can handle image sequences, or stored or streamed video as input.
+The mm-calibrator system has also been integrated into ROS (Robotics Operating System). 
 
-The mm-calibrator system has been integrated into ROS (Robotics Operating System) and is available with other useful resources such as a thermal-infrared camera driver at [http://code.google.com/p/thermalvis-ros-pkg/ thermalvis-ros-pkg]. 
+#### Demonstration of single-view undistortion capability
+On the left is a colorized thermal-infrared image of a reverse-cycle refrigeration external unit. On the right is the corrected image after the application of my calibration method. The lens distortion is almost completely removed, resulting in true straight lines appearing straight in the image.
 
+![Original Image](https://github.com/steevo87/thermalvis/blob/master/media/wiki/refrigeration-distorted.jpg)
+![Undistorted Image](https://github.com/steevo87/thermalvis/blob/master/media/wiki/refrigeration-corrected.jpg)
 
+#### Demonstration of multi-camera/multi-modality calibration capability
+The top row shows three images captured from a multi-device capture rig, comprising a thermal-infrared cameras surrounded by two conventional cameras. The bottom row shows the images after the application of my algorithms. Not only is lens distortion removed, but the views are all aligned vertically, allowing stereo-vision algorithms to be applied efficiently and accurately. The grid-like pattern held by the person (me) in view is part of the method I developed that has proven to be more effective than the conventional approach.
 
-|| http://dl.dropbox.com/u/28723659/fig-1-1-0.jpg || http://dl.dropbox.com/u/28723659/fig-1-2-0.jpg || http://dl.dropbox.com/u/28723659/fig-1-3-0.jpg ||
-|| http://dl.dropbox.com/u/28723659/fig-1-4-0.jpg || http://dl.dropbox.com/u/28723659/fig-1-5-0.jpg || http://dl.dropbox.com/u/28723659/fig-1-6-0.jpg ||
+![Left View (Uncalibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-1-0.jpg) ![Thermal View (Uncalibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-2-0.jpg) ![Right View (Uncalibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-3-0.jpg) 
 
-===Associated papers===
-If you use any of the code or data provided by this project, please cite the following paper, and if possible the project website:
-
-*[http://eprints.qut.edu.au/49583/1/mask-based-calibration.pdf A Mask-Based Approach for the Geometric Calibration of Thermal-Infrared Cameras]* ([http://thermalvis-ros-pkg.googlecode.com/files/vidas_mask-based_2012.bib ref])
-
-|| http://dl.dropbox.com/u/28723659/refrigeration-distorted.jpg || http://dl.dropbox.com/u/28723659/refrigeration-corrected.jpg ||
+![Left View (Calibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-4-0.jpg) ![Thermal View (Calibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-5-0.jpg) ![Right View (Calibrated)](https://github.com/steevo87/thermalvis/blob/master/media/wiki/fig-1-6-0.jpg)
