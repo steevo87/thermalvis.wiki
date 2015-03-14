@@ -1,3 +1,20 @@
+# Core ROS Modules
+
+This project contains 4 core ROS modules, and can be installed as a ROS package [here](http://wiki.ros.org/thermalvis). 
+
+* calibration
+* data streaming
+* sparse optical flow
+* monocular SLAM (under restoration)
+
+# Stand-alone apps
+
+In addition, several stand-alone apps are available that can be compiled in either Windows or Linux, without needing ROS:
+
+* dd-evaluator
+* mm-calibrator
+* monocularSLAM
+
 # mm-calibrator
 Multi-modal and multi-device camera calibration system.
 
