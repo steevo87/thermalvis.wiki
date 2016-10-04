@@ -8,6 +8,7 @@
 http://sourceforge.net/projects/opencvlibrary/files/opencv-win/
 * preferable to unpack the library at one of the following locations:
 "C:/Users/USERNAME/Documents/opencv/build" OR "C:/Users/Public/Documents/opencv/build"
+* you might need to add the binaries directory to your system PATH variable (in windows) e.g. C:\Users\Public\Downloads\opencv\build\x64\vc14\bin
 
 ---
 ## Recommended
