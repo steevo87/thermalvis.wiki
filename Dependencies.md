@@ -13,11 +13,12 @@ http://sourceforge.net/projects/opencvlibrary/files/opencv-win/
 ## Recommended
 ---
 #### BOOST (For XML configuration file parsing)
-* recommended version is boost_1_55_0-msvc-11.0-64.exe
-* http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0/
+* recommended version is boost_1_61_0-msvc-14.0-64.exe but boost_1_55_0-msvc-11.0-64.exe has also been tested
+* http://sourceforge.net/projects/boost/files/boost-binaries/1.61.0/
+* make sure to get the correct one for your architecture, platform and IDE version
 * may need to add the following to the System Path:
- * BOOST_LIBRARYDIR = C:\local\boost_1_55_0\lib64-msvc-11.0
- * BOOST_ROOT = C:\local\boost_1_55_0
+ * BOOST_LIBRARYDIR = C:\local\boost_1_61_0\lib64-msvc-14.0
+ * BOOST_ROOT = C:\local\boost_1_61_0
 * beware of the directions of the slashes in the directory paths!
 
 #### Qt (For Graphical User Interface)
