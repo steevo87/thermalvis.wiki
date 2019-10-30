@@ -3,7 +3,7 @@
 ---
 ## Required
 ---
-#### OPENCV
+#### OPENCV 3.0.0
 * recommended to download a pre-compiled binary installer e.g. from here:
 http://sourceforge.net/projects/opencvlibrary/files/opencv-win/
 * preferable to unpack the library at one of the following locations:
